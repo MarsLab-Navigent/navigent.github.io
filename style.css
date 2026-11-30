@@ -186,6 +186,8 @@ nav.top .wrap { display: flex; align-items: center; gap: 22px; height: var(--nav
 .plate.wide { margin-top: 40px; padding: 22px 22px 18px; }
 .plate.teaser { padding: 14px; }
 #teaser { padding-top: clamp(40px, 6vw, 72px); }
+/* A portrait graphic under the teaser (the R2R-CE leaderboard): centred, narrower than the column. */
+.plate.board { width: min(720px, 100%); margin: clamp(28px, 4vw, 44px) auto 0; padding: 14px; }
 .plate.teaser video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 8px; background: #0b1220; }
 .plate img { display: block; width: 100%; height: auto; border-radius: 8px; cursor: zoom-in; }
 .plate figcaption { margin-top: auto; color: var(--muted); font-size: 15px; line-height: 1.55; }
